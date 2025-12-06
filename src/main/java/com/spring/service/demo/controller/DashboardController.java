@@ -7,8 +7,15 @@ import org.springframework.web.bind.annotation.RestController;
 public class DashboardController {
 	
 	@GetMapping("/welcome")
-	public String helloWorld() {
+	public String welcomeWorld() {
 		return "Welcome to demo application";
 	}
+	
+
+	@GetMapping("/hello")
+	public String helloWorld() {
+		return "Hello to demo application";
+	}
+	
 
 }
